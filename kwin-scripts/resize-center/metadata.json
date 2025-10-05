@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Id": "resize-center",
+        "Name": "Resize and Center Window",
+        "Description": "Resizes active window and centers it",
+        "Version": "2.0.0",
+        "Authors": [
+            {
+                "Name": "Dinesh Pandiyan"
+            }
+        ],
+        "License": "MIT",
+        "Category": "Window Management"
+    },
+    "KPackageStructure": "KWin/Script",
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}
